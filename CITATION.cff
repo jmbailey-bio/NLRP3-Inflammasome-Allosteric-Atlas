@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this study, code, or datasets, please cite it as below."
+type: software
+title: "Covalent and Non-Sulfonylurea Allosteric NLRP3 Inhibition vs. Downstream IL-1/Colchicine Therapy: 2026 Cryo-EM Forensics (9Q8V/9IHN/9Z03/8EJ4/7ALV/8RI2), Autoinflammatory Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and CNS-vs-Peripheral Exit-Vector Design"
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+date-released: "2026-12-07"
+version: "1.0.0"
+license: "MIT"
+repository-code: "https://github.com/jmbailey-bio/NLRP3-Inflammasome-Allosteric-Atlas"
+doi: "10.5281/zenodo.24925603"
+keywords:
+  - NLRP3
+  - inflammasome
+  - cryo-EM
+  - allosteric inhibition
+  - pharmacovigilance
+  - FAERS
+  - autoinflammatory disease
+  - exit-vector design

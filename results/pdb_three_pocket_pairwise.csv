@@ -1,0 +1,7 @@
+pdb_a,ligand_a,pdb_b,ligand_b,centroid_dist_A,min_heavy_dist_A,shared_contacts_le4_5A,jaccard_contacts
+9Q8V,A1I4G,9Z03,A1CZP,35.9,27.33,0,0.0
+9Q8V,A1I4G,7ALV,RM5,27.01,21.39,0,0.0
+9Q8V,A1I4G,8RI2,A1H02,28.55,22.61,0,0.0
+9Z03,A1CZP,7ALV,RM5,24.36,14.53,0,0.0
+9Z03,A1CZP,8RI2,A1H02,23.93,13.69,0,0.0
+7ALV,RM5,8RI2,A1H02,1.83,0.59,18,0.75

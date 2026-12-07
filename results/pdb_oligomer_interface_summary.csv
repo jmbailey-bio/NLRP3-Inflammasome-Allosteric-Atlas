@@ -1,0 +1,14 @@
+metric,value,detail
+9Q8V_chainA_interprotomer_buried_sasa_A2,1011.6,Chain A isolated (36396.6) minus intact 10-mer (35385.0)
+9Q8V_chainA_nacht_buried_sasa_A2,189.8,Residues 133-679 on Chain A
+9Q8V_chainA_lrr_buried_sasa_A2,821.9,Residues 680-1036 on Chain A
+9Q8V_all10chains_buried_sasa_min_A2,1011.6,Minimum across Chains A-J
+9Q8V_all10chains_buried_sasa_max_A2,1076.2,Maximum across Chains A-J
+9Q8V_all10chains_buried_sasa_mean_A2,1044.8,Mean across Chains A-J (SD=21.0 A^2)
+9Q8V_bal1516_n_atoms_occluded,0.0,Out of 31 heavy atoms
+9Q8V_bal1516_max_delta_sasa_A2,0.0,Maximum |isolated - intact decamer| heavy-atom SASA difference
+9Q8V_bal1516_min_neighbor_dist_A,19.38,Closest BAL-1516 heavy atom to chains B-J
+9Q8V_bal1516_10chain_exposed_sasa_cv_pct,5.467,Mean=47.92 +/- 2.62 A^2 across Chains A-J
+8EJ4_chainA_total_20mer_buried_sasa_A2,3332.3,3.29-fold vs 9Q8V Chain A (10 NLRP3 + 10 NEK7)
+8EJ4_chainA_nlrp3_nlrp3_buried_sasa_A2,2314.5,2.29-fold vs 9Q8V Chain A (homomeric NLRP3-NLRP3 only)
+8EJ4_chainA_nlrp3_nek7_buried_sasa_A2,1017.8,Heteromeric NLRP3-NEK7 licensing interface (standalone NEK7=1017.8 A^2)

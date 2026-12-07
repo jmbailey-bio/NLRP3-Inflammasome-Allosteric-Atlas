@@ -1,0 +1,901 @@
+{
+  "n_ot_genes": 8,
+  "n_ot_diseases": 8,
+  "n_clinvar_verified": 10,
+  "uniprot_proteins": {
+    "Q96P20": {
+      "gene": "NLRP3",
+      "accession": "Q96P20",
+      "length": 1036,
+      "protein_name": "NACHT, LRR and PYD domains-containing protein 3"
+    },
+    "O15553": {
+      "gene": "MEFV",
+      "accession": "O15553",
+      "length": 781,
+      "protein_name": "Pyrin"
+    },
+    "Q9ULZ3": {
+      "gene": "PYCARD",
+      "accession": "Q9ULZ3",
+      "length": 195,
+      "protein_name": "Apoptosis-associated speck-like protein containing a CARD"
+    },
+    "P29466": {
+      "gene": "CASP1",
+      "accession": "P29466",
+      "length": 404,
+      "protein_name": "Caspase-1"
+    }
+  },
+  "nlrp3_top_ot_diseases": [
+    {
+      "disease_name": "Cryopyrin-associated periodic syndrome",
+      "ot_overall_score": 0.5919,
+      "genetic_association": 0.9273,
+      "clinical": 0.0
+    },
+    {
+      "disease_name": "Ulcerative colitis",
+      "ot_overall_score": 0.1408,
+      "genetic_association": 0.1649,
+      "clinical": 0.0
+    },
+    {
+      "disease_name": "Rheumatoid arthritis",
+      "ot_overall_score": 0.1157,
+      "genetic_association": 0.0,
+      "clinical": 0.0
+    },
+    {
+      "disease_name": "Atherosclerosis",
+      "ot_overall_score": 0.1152,
+      "genetic_association": 0.0,
+      "clinical": 0.0
+    },
+    {
+      "disease_name": "Gout",
+      "ot_overall_score": 0.0904,
+      "genetic_association": 0.0,
+      "clinical": 0.0
+    },
+    {
+      "disease_name": "Pericarditis",
+      "ot_overall_score": 0.0626,
+      "genetic_association": 0.0,
+      "clinical": 0.0
+    },
+    {
+      "disease_name": "Systemic-onset juvenile idiopathic arthritis",
+      "ot_overall_score": 0.0453,
+      "genetic_association": 0.0,
+      "clinical": 0.0
+    },
+    {
+      "disease_name": "Familial Mediterranean fever",
+      "ot_overall_score": 0.0415,
+      "genetic_association": 0.0,
+      "clinical": 0.0
+    }
+  ],
+  "geo_cohorts": [
+    {
+      "gse": "GSE43553",
+      "pmid": "23223423",
+      "platform": "GPL571 (HG-U133A 2.0)",
+      "tissue": "PBMC",
+      "disease_domain": "Monogenic CAPS (22 NLRP3-mut + 1 mut-neg) & TRAPS/MKD/PAPA",
+      "total_arrays": 100,
+      "unique_subjects_analyzed": 100,
+      "design_type": "Unpaired cross-sectional (0 pseudo-replication)",
+      "log2_transformed_by_script": false,
+      "groups_summary": "Clinical CAPS=23 (22 NLRP3-mutation-positive + 1 NLRP3-mutation-negative GSM1065201); Other monogenic AID (TRAPS/MKD/PAPA)=43; Healthy=34 (14 pediatric, 20 adult)"
+    },
+    {
+      "gse": "GSE80060",
+      "pmid": "28115015",
+      "platform": "GPL570 (HG-U133 Plus 2.0)",
+      "tissue": "Whole blood",
+      "disease_domain": "Systemic JIA (Still's) + Canakinumab vs Placebo Trial",
+      "total_arrays": 206,
+      "unique_subjects_analyzed": 126,
+      "design_type": "Unpaired baseline (1/subject) + Paired longitudinal Day 3 vs Day 1 PD + DiD & leukocyte audit",
+      "log2_transformed_by_script": true,
+      "groups_summary": "Baseline sJIA=104 vs Healthy=22; Paired Canakinumab=65 pairs (SJIA_1 open-label=43, SJIA_2 randomized=22); Paired Placebo (SJIA_2)=9 pairs"
+    },
+    {
+      "gse": "GSE87466",
+      "pmid": "29401083",
+      "platform": "GPL13158 (HT HG-U133+ PM)",
+      "tissue": "Colon mucosa",
+      "disease_domain": "Active Ulcerative Colitis (IBD)",
+      "total_arrays": 108,
+      "unique_subjects_analyzed": 108,
+      "design_type": "Unpaired cross-sectional (0 pseudo-replication)",
+      "log2_transformed_by_script": false,
+      "groups_summary": "Active UC=87; Normal colon=21"
+    },
+    {
+      "gse": "GSE55235",
+      "pmid": "24690414",
+      "platform": "GPL96 (HG-U133A)",
+      "tissue": "Joint synovium",
+      "disease_domain": "Rheumatoid Arthritis & Osteoarthritis Synovium",
+      "total_arrays": 30,
+      "unique_subjects_analyzed": 30,
+      "design_type": "Unpaired cross-sectional (0 pseudo-replication)",
+      "log2_transformed_by_script": true,
+      "groups_summary": "RA=10; OA=10; Healthy synovium=10"
+    }
+  ],
+  "geo_top_unpaired_nlrp3_il1b": [
+    {
+      "contrast_id": "GSE43553_CAPS_NLRP3mut_vs_HealthyAll",
+      "gene": "NLRP3",
+      "hedges_g": -0.1029,
+      "log2_fc": -0.0448,
+      "p_value": 0.7111956755765546,
+      "q_bh_within": 0.775849827901696
+    },
+    {
+      "contrast_id": "GSE43553_CAPS_NLRP3mut_vs_HealthyAll",
+      "gene": "CASP1",
+      "hedges_g": -0.9001,
+      "log2_fc": -0.3282,
+      "p_value": 0.0030984402343563196,
+      "q_bh_within": 0.02911988509438971
+    },
+    {
+      "contrast_id": "GSE43553_CAPS_NLRP3mut_vs_HealthyAll",
+      "gene": "IL1B",
+      "hedges_g": 0.8909,
+      "log2_fc": 0.8911,
+      "p_value": 0.00801461121254473,
+      "q_bh_within": 0.02911988509438971
+    },
+    {
+      "contrast_id": "GSE43553_CAPS_NLRP3mut_vs_HealthyAll",
+      "gene": "GSDMD",
+      "hedges_g": 0.8198,
+      "log2_fc": 0.2841,
+      "p_value": 0.00970662836479657,
+      "q_bh_within": 0.02911988509438971
+    },
+    {
+      "contrast_id": "GSE43553_CAPS_NLRP3mut_vs_HealthyAll",
+      "gene": "MEFV",
+      "hedges_g": 0.5003,
+      "log2_fc": 0.3439,
+      "p_value": 0.08329815353829575,
+      "q_bh_within": 0.14279683463707843
+    },
+    {
+      "contrast_id": "GSE43553_CAPS_NLRP3mut_vs_HealthyAll",
+      "gene": "IL1RN",
+      "hedges_g": 0.8873,
+      "log2_fc": 0.6497,
+      "p_value": 0.006389082028390264,
+      "q_bh_within": 0.02911988509438971
+    },
+    {
+      "contrast_id": "GSE43553_CAPS_NLRP3mut_vs_HealthyAll",
+      "gene": "NFE2L2",
+      "hedges_g": 0.0599,
+      "log2_fc": 0.0302,
+      "p_value": 0.8250219056348648,
+      "q_bh_within": 0.8250219056348648
+    },
+    {
+      "contrast_id": "GSE43553_CAPS_NLRP3mut_vs_HealthyAll",
+      "gene": "AMBRA1",
+      "hedges_g": -0.2834,
+      "log2_fc": -0.0685,
+      "p_value": 0.34101748547965116,
+      "q_bh_within": 0.40922098257558137
+    },
+    {
+      "contrast_id": "GSE43553_OtherAID_vs_HealthyAll",
+      "gene": "NLRP3",
+      "hedges_g": -0.0747,
+      "log2_fc": -0.0356,
+      "p_value": 0.7365871849343745,
+      "q_bh_within": 0.8035496562920449
+    },
+    {
+      "contrast_id": "GSE43553_OtherAID_vs_HealthyAll",
+      "gene": "CASP1",
+      "hedges_g": -0.509,
+      "log2_fc": -0.2087,
+      "p_value": 0.022323486183527738,
+      "q_bh_within": 0.13394091710116643
+    },
+    {
+      "contrast_id": "GSE43553_OtherAID_vs_HealthyAll",
+      "gene": "IL1B",
+      "hedges_g": 0.2576,
+      "log2_fc": 0.1797,
+      "p_value": 0.25252793050048045,
+      "q_bh_within": 0.3787918957507207
+    },
+    {
+      "contrast_id": "GSE43553_OtherAID_vs_HealthyAll",
+      "gene": "GSDMD",
+      "hedges_g": 0.0911,
+      "log2_fc": 0.031,
+      "p_value": 0.6773352127343585,
+      "q_bh_within": 0.8035496562920449
+    },
+    {
+      "contrast_id": "GSE43553_OtherAID_vs_HealthyAll",
+      "gene": "MEFV",
+      "hedges_g": 0.2884,
+      "log2_fc": 0.1907,
+      "p_value": 0.20375160223688044,
+      "q_bh_within": 0.3492884609775093
+    },
+    {
+      "contrast_id": "GSE43553_OtherAID_vs_HealthyAll",
+      "gene": "IL1RN",
+      "hedges_g": 0.1751,
+      "log2_fc": 0.1272,
+      "p_value": 0.4202980097462338,
+      "q_bh_within": 0.5603973463283117
+    },
+    {
+      "contrast_id": "GSE43553_OtherAID_vs_HealthyAll",
+      "gene": "NFE2L2",
+      "hedges_g": 0.3134,
+      "log2_fc": 0.1601,
+      "p_value": 0.17067717305004423,
+      "q_bh_within": 0.34135434610008847
+    },
+    {
+      "contrast_id": "GSE43553_OtherAID_vs_HealthyAll",
+      "gene": "AMBRA1",
+      "hedges_g": 0.3153,
+      "log2_fc": 0.067,
+      "p_value": 0.16334390142087596,
+      "q_bh_within": 0.34135434610008847
+    },
+    {
+      "contrast_id": "GSE80060_sJIA_BL_vs_Healthy",
+      "gene": "NLRP3",
+      "hedges_g": 0.3293,
+      "log2_fc": 0.1572,
+      "p_value": 0.12432405843721474,
+      "q_bh_within": 0.16576541124961966
+    },
+    {
+      "contrast_id": "GSE80060_sJIA_BL_vs_Healthy",
+      "gene": "CASP1",
+      "hedges_g": 0.7531,
+      "log2_fc": 0.3704,
+      "p_value": 0.0003593436885517089,
+      "q_bh_within": 0.0007186873771034178
+    },
+    {
+      "contrast_id": "GSE80060_sJIA_BL_vs_Healthy",
+      "gene": "IL1B",
+      "hedges_g": 1.0249,
+      "log2_fc": 0.8483,
+      "p_value": 2.0893921248173195e-07,
+      "q_bh_within": 6.268176374451959e-07
+    },
+    {
+      "contrast_id": "GSE80060_sJIA_BL_vs_Healthy",
+      "gene": "GSDMD",
+      "hedges_g": 0.166,
+      "log2_fc": 0.0742,
+      "p_value": 0.4510420936631658,
+      "q_bh_within": 0.49204592035981726
+    },
+    {
+      "contrast_id": "GSE80060_sJIA_BL_vs_Healthy",
+      "gene": "MEFV",
+      "hedges_g": -0.2423,
+      "log2_fc": -0.0628,
+      "p_value": 0.24663018890900335,
+      "q_bh_within": 0.295956226690804
+    },
+    {
+      "contrast_id": "GSE80060_sJIA_BL_vs_Healthy",
+      "gene": "IL1RN",
+      "hedges_g": 1.0468,
+      "log2_fc": 0.4219,
+      "p_value": 0.0002000098162802497,
+      "q_bh_within": 0.0004800235590725993
+    },
+    {
+      "contrast_id": "GSE80060_sJIA_BL_vs_Healthy",
+      "gene": "NFE2L2",
+      "hedges_g": 1.4596,
+      "log2_fc": 0.5934,
+      "p_value": 4.509018323687263e-09,
+      "q_bh_within": 1.8036073294749053e-08
+    },
+    {
+      "contrast_id": "GSE80060_sJIA_BL_vs_Healthy",
+      "gene": "AMBRA1",
+      "hedges_g": -1.1171,
+      "log2_fc": -0.5324,
+      "p_value": 9.667694710286447e-10,
+      "q_bh_within": 8.350351329515457e-09
+    },
+    {
+      "contrast_id": "GSE87466_UC_vs_Normal",
+      "gene": "NLRP3",
+      "hedges_g": 1.2725,
+      "log2_fc": 0.7464,
+      "p_value": 4.895202804257641e-07,
+      "q_bh_within": 1.1748486730218338e-06
+    },
+    {
+      "contrast_id": "GSE87466_UC_vs_Normal",
+      "gene": "CASP1",
+      "hedges_g": 2.2723,
+      "log2_fc": 1.093,
+      "p_value": 4.327062232396355e-11,
+      "q_bh_within": 1.730824892958542e-10
+    },
+    {
+      "contrast_id": "GSE87466_UC_vs_Normal",
+      "gene": "IL1B",
+      "hedges_g": 2.2666,
+      "log2_fc": 3.0527,
+      "p_value": 1.997566293826443e-18,
+      "q_bh_within": 2.3970795525917317e-17
+    },
+    {
+      "contrast_id": "GSE87466_UC_vs_Normal",
+      "gene": "GSDMD",
+      "hedges_g": 0.1995,
+      "log2_fc": 0.0803,
+      "p_value": 0.49984909785743087,
+      "q_bh_within": 0.49984909785743087
+    },
+    {
+      "contrast_id": "GSE87466_UC_vs_Normal",
+      "gene": "MEFV",
+      "hedges_g": 0.4377,
+      "log2_fc": 0.1503,
+      "p_value": 0.106618119317797,
+      "q_bh_within": 0.14819297772859286
+    },
+    {
+      "contrast_id": "GSE87466_UC_vs_Normal",
+      "gene": "IL1RN",
+      "hedges_g": 3.2969,
+      "log2_fc": 3.0178,
+      "p_value": 1.0792774357810588e-11,
+      "q_bh_within": 6.475664614686353e-11
+    },
+    {
+      "contrast_id": "GSE87466_UC_vs_Normal",
+      "gene": "NFE2L2",
+      "hedges_g": -0.269,
+      "log2_fc": -0.1366,
+      "p_value": 0.31260998126119444,
+      "q_bh_within": 0.3751319775134333
+    },
+    {
+      "contrast_id": "GSE87466_UC_vs_Normal",
+      "gene": "AMBRA1",
+      "hedges_g": -0.4245,
+      "log2_fc": -0.1685,
+      "p_value": 0.11114473329644464,
+      "q_bh_within": 0.14819297772859286
+    },
+    {
+      "contrast_id": "GSE55235_RA_vs_Healthy",
+      "gene": "NLRP3",
+      "hedges_g": 2.0373,
+      "log2_fc": 1.9644,
+      "p_value": 0.0001764616817233257,
+      "q_bh_within": 0.0007058467268933028
+    },
+    {
+      "contrast_id": "GSE55235_RA_vs_Healthy",
+      "gene": "CASP1",
+      "hedges_g": 1.8236,
+      "log2_fc": 0.886,
+      "p_value": 0.00047540570642354995,
+      "q_bh_within": 0.00142621711927065
+    },
+    {
+      "contrast_id": "GSE55235_RA_vs_Healthy",
+      "gene": "IL1B",
+      "hedges_g": -0.9365,
+      "log2_fc": -0.5621,
+      "p_value": 0.04257114585467794,
+      "q_bh_within": 0.07297910717944789
+    },
+    {
+      "contrast_id": "GSE55235_RA_vs_Healthy",
+      "gene": "GSDMD",
+      "hedges_g": 0.4826,
+      "log2_fc": 0.2654,
+      "p_value": 0.2746534239729155,
+      "q_bh_within": 0.32958410876749855
+    },
+    {
+      "contrast_id": "GSE55235_RA_vs_Healthy",
+      "gene": "MEFV",
+      "hedges_g": -0.3405,
+      "log2_fc": -0.4551,
+      "p_value": 0.4370542217164025,
+      "q_bh_within": 0.47678642369062096
+    },
+    {
+      "contrast_id": "GSE55235_RA_vs_Healthy",
+      "gene": "IL1RN",
+      "hedges_g": 1.4363,
+      "log2_fc": 0.6841,
+      "p_value": 0.0036081433315949887,
+      "q_bh_within": 0.008659543995827973
+    },
+    {
+      "contrast_id": "GSE55235_RA_vs_Healthy",
+      "gene": "NFE2L2",
+      "hedges_g": -0.2715,
+      "log2_fc": -0.0725,
+      "p_value": 0.5347222185055299,
+      "q_bh_within": 0.5347222185055299
+    },
+    {
+      "contrast_id": "GSE55235_RA_vs_Healthy",
+      "gene": "AMBRA1",
+      "hedges_g": -0.8019,
+      "log2_fc": -0.3841,
+      "p_value": 0.07887155607118496,
+      "q_bh_within": 0.11830733410677743
+    }
+  ],
+  "geo_paired_canakinumab_vs_placebo": [
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "NLRP3",
+      "n_pairs": 65,
+      "cohens_dz": -0.7127,
+      "mean_paired_log2_fc": -0.3801,
+      "p_value": 2.73973992080224e-07,
+      "q_bh_within": 5.47947984160448e-07
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "PYCARD",
+      "n_pairs": 65,
+      "cohens_dz": -0.749,
+      "mean_paired_log2_fc": -0.2901,
+      "p_value": 8.695812034336842e-08,
+      "q_bh_within": 2.0869948882408418e-07
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "CASP1",
+      "n_pairs": 65,
+      "cohens_dz": -0.6703,
+      "mean_paired_log2_fc": -0.3038,
+      "p_value": 1.0253598638891715e-06,
+      "q_bh_within": 1.757759766667151e-06
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "IL1B",
+      "n_pairs": 65,
+      "cohens_dz": -1.1583,
+      "mean_paired_log2_fc": -0.9812,
+      "p_value": 1.4550303155179215e-13,
+      "q_bh_within": 1.7460363786215058e-12
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "IL18",
+      "n_pairs": 65,
+      "cohens_dz": -0.2395,
+      "mean_paired_log2_fc": -0.1317,
+      "p_value": 0.057916319963305624,
+      "q_bh_within": 0.06318143995996978
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "GSDMD",
+      "n_pairs": 65,
+      "cohens_dz": -0.1694,
+      "mean_paired_log2_fc": -0.0688,
+      "p_value": 0.17679993271127434,
+      "q_bh_within": 0.17679993271127434
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "NEK7",
+      "n_pairs": 65,
+      "cohens_dz": -0.2447,
+      "mean_paired_log2_fc": -0.1328,
+      "p_value": 0.05279575710971185,
+      "q_bh_within": 0.06318143995996978
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "MEFV",
+      "n_pairs": 65,
+      "cohens_dz": -0.5522,
+      "mean_paired_log2_fc": -0.1531,
+      "p_value": 3.481789348305197e-05,
+      "q_bh_within": 5.222684022457796e-05
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "IL1RN",
+      "n_pairs": 65,
+      "cohens_dz": -0.9935,
+      "mean_paired_log2_fc": -0.464,
+      "p_value": 3.101137582068637e-11,
+      "q_bh_within": 1.8606825492411822e-10
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "IL1R1",
+      "n_pairs": 65,
+      "cohens_dz": -0.9754,
+      "mean_paired_log2_fc": -0.8667,
+      "p_value": 5.60769045805715e-11,
+      "q_bh_within": 2.24307618322286e-10
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "NFE2L2",
+      "n_pairs": 65,
+      "cohens_dz": -0.7596,
+      "mean_paired_log2_fc": -0.3391,
+      "p_value": 6.205199050835848e-08,
+      "q_bh_within": 1.8615597152507545e-07
+    },
+    {
+      "contrast_id": "GSE80060_Canakinumab_Day3_vs_Day1",
+      "gene": "AMBRA1",
+      "n_pairs": 65,
+      "cohens_dz": 0.3597,
+      "mean_paired_log2_fc": 0.1029,
+      "p_value": 0.005112778800701655,
+      "q_bh_within": 0.00681703840093554
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "NLRP3",
+      "n_pairs": 9,
+      "cohens_dz": -0.3676,
+      "mean_paired_log2_fc": -0.057,
+      "p_value": 0.3021846018967312,
+      "q_bh_within": 0.5047664773728362
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "PYCARD",
+      "n_pairs": 9,
+      "cohens_dz": -0.6311,
+      "mean_paired_log2_fc": -0.2262,
+      "p_value": 0.09492631178732235,
+      "q_bh_within": 0.2847789353619671
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "CASP1",
+      "n_pairs": 9,
+      "cohens_dz": -0.3511,
+      "mean_paired_log2_fc": -0.1867,
+      "p_value": 0.32292884589180393,
+      "q_bh_within": 0.5047664773728362
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "IL1B",
+      "n_pairs": 9,
+      "cohens_dz": -1.1021,
+      "mean_paired_log2_fc": -0.3478,
+      "p_value": 0.010757021151406459,
+      "q_bh_within": 0.12908425381687752
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "IL18",
+      "n_pairs": 9,
+      "cohens_dz": -0.3408,
+      "mean_paired_log2_fc": -0.2017,
+      "p_value": 0.3365109849152241,
+      "q_bh_within": 0.5047664773728362
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "GSDMD",
+      "n_pairs": 9,
+      "cohens_dz": -0.7544,
+      "mean_paired_log2_fc": -0.174,
+      "p_value": 0.053442515251452716,
+      "q_bh_within": 0.2847789353619671
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "NEK7",
+      "n_pairs": 9,
+      "cohens_dz": 0.0511,
+      "mean_paired_log2_fc": 0.0114,
+      "p_value": 0.8819043413811393,
+      "q_bh_within": 0.8819043413811393
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "MEFV",
+      "n_pairs": 9,
+      "cohens_dz": -0.2715,
+      "mean_paired_log2_fc": -0.064,
+      "p_value": 0.4389993725905639,
+      "q_bh_within": 0.5853324967874185
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "IL1RN",
+      "n_pairs": 9,
+      "cohens_dz": -0.6451,
+      "mean_paired_log2_fc": -0.1453,
+      "p_value": 0.08897987895776328,
+      "q_bh_within": 0.2847789353619671
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "IL1R1",
+      "n_pairs": 9,
+      "cohens_dz": -0.2063,
+      "mean_paired_log2_fc": -0.1362,
+      "p_value": 0.5532235408412514,
+      "q_bh_within": 0.6638682490095016
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "NFE2L2",
+      "n_pairs": 9,
+      "cohens_dz": 0.3514,
+      "mean_paired_log2_fc": 0.0705,
+      "p_value": 0.3225700898713014,
+      "q_bh_within": 0.5047664773728362
+    },
+    {
+      "contrast_id": "GSE80060_Placebo_Day3_vs_Day1",
+      "gene": "AMBRA1",
+      "n_pairs": 9,
+      "cohens_dz": 0.1316,
+      "mean_paired_log2_fc": 0.037,
+      "p_value": 0.7032937812843183,
+      "q_bh_within": 0.7672295795828927
+    }
+  ],
+  "geo_sjia_did_and_leukocyte_audit": [
+    {
+      "gene": "NLRP3",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": 0.3293,
+      "cana_pooled_n65_cohens_dz": -0.7127,
+      "did_sjia2_n22_vs_n9_p": 0.000553179671830164,
+      "did_sjia2_q_bh_panel12": 0.003319078030980984,
+      "did_pooled_n65_vs_n9_p": 0.0004006933304227895,
+      "did_pooled_q_bh_panel12": 0.001602773321691158,
+      "corr_delta_vs_CSF3R_r": 0.4022,
+      "corr_delta_vs_CD3D_r": -0.5868
+    },
+    {
+      "gene": "PYCARD",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": -0.0968,
+      "cana_pooled_n65_cohens_dz": -0.749,
+      "did_sjia2_n22_vs_n9_p": 0.31570450334215516,
+      "did_sjia2_q_bh_panel12": 0.46492251968724213,
+      "did_pooled_n65_vs_n9_p": 0.629897173147484,
+      "did_pooled_q_bh_panel12": 0.687160552524528,
+      "corr_delta_vs_CSF3R_r": 0.7064,
+      "corr_delta_vs_CD3D_r": -0.5046
+    },
+    {
+      "gene": "CASP1",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": 0.7531,
+      "cana_pooled_n65_cohens_dz": -0.6703,
+      "did_sjia2_n22_vs_n9_p": 0.3486918897654316,
+      "did_sjia2_q_bh_panel12": 0.46492251968724213,
+      "did_pooled_n65_vs_n9_p": 0.5433696772783185,
+      "did_pooled_q_bh_panel12": 0.6520436127339823,
+      "corr_delta_vs_CSF3R_r": 0.6203,
+      "corr_delta_vs_CD3D_r": -0.358
+    },
+    {
+      "gene": "IL1B",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": 1.0249,
+      "cana_pooled_n65_cohens_dz": -1.1583,
+      "did_sjia2_n22_vs_n9_p": 0.00870803015836402,
+      "did_sjia2_q_bh_panel12": 0.03483212063345608,
+      "did_pooled_n65_vs_n9_p": 0.00020386620895845934,
+      "did_pooled_q_bh_panel12": 0.0012231972537507562,
+      "corr_delta_vs_CSF3R_r": 0.7053,
+      "corr_delta_vs_CD3D_r": -0.5151
+    },
+    {
+      "gene": "IL18",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": -0.2731,
+      "cana_pooled_n65_cohens_dz": -0.2395,
+      "did_sjia2_n22_vs_n9_p": 0.6606519413282054,
+      "did_sjia2_q_bh_panel12": 0.6837058030213081,
+      "did_pooled_n65_vs_n9_p": 0.7444330040126583,
+      "did_pooled_q_bh_panel12": 0.7444330040126583,
+      "corr_delta_vs_CSF3R_r": -0.1099,
+      "corr_delta_vs_CD3D_r": -0.037
+    },
+    {
+      "gene": "GSDMD",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": 0.166,
+      "cana_pooled_n65_cohens_dz": -0.1694,
+      "did_sjia2_n22_vs_n9_p": 0.2701427734430942,
+      "did_sjia2_q_bh_panel12": 0.46310189733101853,
+      "did_pooled_n65_vs_n9_p": 0.2691470340111809,
+      "did_pooled_q_bh_panel12": 0.46139491544773864,
+      "corr_delta_vs_CSF3R_r": 0.47,
+      "corr_delta_vs_CD3D_r": -0.3543
+    },
+    {
+      "gene": "NEK7",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": 0.5496,
+      "cana_pooled_n65_cohens_dz": -0.2447,
+      "did_sjia2_n22_vs_n9_p": 0.020616878475332584,
+      "did_sjia2_q_bh_panel12": 0.046629110740595364,
+      "did_pooled_n65_vs_n9_p": 0.16336089315565117,
+      "did_pooled_q_bh_panel12": 0.32672178631130233,
+      "corr_delta_vs_CSF3R_r": 0.2605,
+      "corr_delta_vs_CD3D_r": -0.2783
+    },
+    {
+      "gene": "MEFV",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": -0.2423,
+      "cana_pooled_n65_cohens_dz": -0.5522,
+      "did_sjia2_n22_vs_n9_p": 0.5918487659739091,
+      "did_sjia2_q_bh_panel12": 0.6837058030213081,
+      "did_pooled_n65_vs_n9_p": 0.3210075389435751,
+      "did_pooled_q_bh_panel12": 0.48151130841536266,
+      "corr_delta_vs_CSF3R_r": 0.6046,
+      "corr_delta_vs_CD3D_r": -0.5907
+    },
+    {
+      "gene": "IL1RN",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": 1.0468,
+      "cana_pooled_n65_cohens_dz": -0.9935,
+      "did_sjia2_n22_vs_n9_p": 0.023314555370297682,
+      "did_sjia2_q_bh_panel12": 0.046629110740595364,
+      "did_pooled_n65_vs_n9_p": 0.00319246990537546,
+      "did_pooled_q_bh_panel12": 0.00957740971612638,
+      "corr_delta_vs_CSF3R_r": 0.7014,
+      "corr_delta_vs_CD3D_r": -0.654
+    },
+    {
+      "gene": "IL1R1",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": 1.3274,
+      "cana_pooled_n65_cohens_dz": -0.9754,
+      "did_sjia2_n22_vs_n9_p": 0.021540810696413924,
+      "did_sjia2_q_bh_panel12": 0.046629110740595364,
+      "did_pooled_n65_vs_n9_p": 0.01139728340738204,
+      "did_pooled_q_bh_panel12": 0.027353480177716896,
+      "corr_delta_vs_CSF3R_r": 0.8561,
+      "corr_delta_vs_CD3D_r": -0.6743
+    },
+    {
+      "gene": "NFE2L2",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": 1.4596,
+      "cana_pooled_n65_cohens_dz": -0.7596,
+      "did_sjia2_n22_vs_n9_p": 5.376083094717852e-05,
+      "did_sjia2_q_bh_panel12": 0.0006451299713661423,
+      "did_pooled_n65_vs_n9_p": 0.00011113586359487156,
+      "did_pooled_q_bh_panel12": 0.0012231972537507562,
+      "corr_delta_vs_CSF3R_r": 0.5645,
+      "corr_delta_vs_CD3D_r": -0.4526
+    },
+    {
+      "gene": "AMBRA1",
+      "gene_group": "inflammasome_panel",
+      "bl_sjia_vs_healthy_hedges_g": -1.1171,
+      "cana_pooled_n65_cohens_dz": 0.3597,
+      "did_sjia2_n22_vs_n9_p": 0.6837058030213081,
+      "did_sjia2_q_bh_panel12": 0.6837058030213081,
+      "did_pooled_n65_vs_n9_p": 0.5250648324646002,
+      "did_pooled_q_bh_panel12": 0.6520436127339823,
+      "corr_delta_vs_CSF3R_r": -0.1365,
+      "corr_delta_vs_CD3D_r": 0.0427
+    },
+    {
+      "gene": "S100A8",
+      "gene_group": "neutrophil_myeloid_marker",
+      "bl_sjia_vs_healthy_hedges_g": 2.7409,
+      "cana_pooled_n65_cohens_dz": -0.9752,
+      "did_sjia2_n22_vs_n9_p": 0.0032527022077717717,
+      "did_sjia2_q_bh_panel12": NaN,
+      "did_pooled_n65_vs_n9_p": 0.0041077424884796605,
+      "did_pooled_q_bh_panel12": NaN,
+      "corr_delta_vs_CSF3R_r": 0.705,
+      "corr_delta_vs_CD3D_r": -0.3187
+    },
+    {
+      "gene": "S100A9",
+      "gene_group": "neutrophil_myeloid_marker",
+      "bl_sjia_vs_healthy_hedges_g": 2.6884,
+      "cana_pooled_n65_cohens_dz": -0.9406,
+      "did_sjia2_n22_vs_n9_p": 0.008581887652330216,
+      "did_sjia2_q_bh_panel12": NaN,
+      "did_pooled_n65_vs_n9_p": 0.01938353719343471,
+      "did_pooled_q_bh_panel12": NaN,
+      "corr_delta_vs_CSF3R_r": 0.8878,
+      "corr_delta_vs_CD3D_r": -0.441
+    },
+    {
+      "gene": "CSF3R",
+      "gene_group": "neutrophil_myeloid_marker",
+      "bl_sjia_vs_healthy_hedges_g": -0.1992,
+      "cana_pooled_n65_cohens_dz": -0.8571,
+      "did_sjia2_n22_vs_n9_p": 0.0458090982194125,
+      "did_sjia2_q_bh_panel12": NaN,
+      "did_pooled_n65_vs_n9_p": 0.08743266522690418,
+      "did_pooled_q_bh_panel12": NaN,
+      "corr_delta_vs_CSF3R_r": 1.0,
+      "corr_delta_vs_CD3D_r": -0.5903
+    },
+    {
+      "gene": "FCGR3B",
+      "gene_group": "neutrophil_myeloid_marker",
+      "bl_sjia_vs_healthy_hedges_g": 0.3943,
+      "cana_pooled_n65_cohens_dz": -0.8003,
+      "did_sjia2_n22_vs_n9_p": 0.010688953174320781,
+      "did_sjia2_q_bh_panel12": NaN,
+      "did_pooled_n65_vs_n9_p": 0.01552933199205065,
+      "did_pooled_q_bh_panel12": NaN,
+      "corr_delta_vs_CSF3R_r": 0.772,
+      "corr_delta_vs_CD3D_r": -0.5233
+    },
+    {
+      "gene": "CD3D",
+      "gene_group": "t_cell_marker",
+      "bl_sjia_vs_healthy_hedges_g": -1.0433,
+      "cana_pooled_n65_cohens_dz": 0.6594,
+      "did_sjia2_n22_vs_n9_p": 0.14029926974947363,
+      "did_sjia2_q_bh_panel12": NaN,
+      "did_pooled_n65_vs_n9_p": 0.14215972379685524,
+      "did_pooled_q_bh_panel12": NaN,
+      "corr_delta_vs_CSF3R_r": -0.5903,
+      "corr_delta_vs_CD3D_r": 1.0
+    },
+    {
+      "gene": "CD3E",
+      "gene_group": "t_cell_marker",
+      "bl_sjia_vs_healthy_hedges_g": -1.0474,
+      "cana_pooled_n65_cohens_dz": 0.5468,
+      "did_sjia2_n22_vs_n9_p": 0.23969967477976747,
+      "did_sjia2_q_bh_panel12": NaN,
+      "did_pooled_n65_vs_n9_p": 0.2628135536900995,
+      "did_pooled_q_bh_panel12": NaN,
+      "corr_delta_vs_CSF3R_r": -0.6514,
+      "corr_delta_vs_CD3D_r": 0.5855
+    },
+    {
+      "gene": "LCK",
+      "gene_group": "t_cell_marker",
+      "bl_sjia_vs_healthy_hedges_g": -1.4513,
+      "cana_pooled_n65_cohens_dz": 0.7394,
+      "did_sjia2_n22_vs_n9_p": 0.10311392845470956,
+      "did_sjia2_q_bh_panel12": NaN,
+      "did_pooled_n65_vs_n9_p": 0.11892426468950797,
+      "did_pooled_q_bh_panel12": NaN,
+      "corr_delta_vs_CSF3R_r": -0.687,
+      "corr_delta_vs_CD3D_r": 0.8398
+    }
+  ]
+}

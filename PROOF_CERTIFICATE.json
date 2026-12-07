@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-f86b5c235c66",
+  "issued_at_utc": "2026-12-07T09:55:45Z",
+  "topic_id": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+  "project": "frontier-immuno-autoimmune",
+  "workspace": "2026-12-07-immuno-nlrp3-inflammasome",
+  "pdf_filename": "NLRP3_Inflammasome_Allosteric_Atlas_Preprint.pdf",
+  "pdf_sha256": "6c3e20280b9ce479654de46695928e4f1069094c6ccc87aebc19bd8bb984179b",
+  "pdf_bytes": 5590539,
+  "preproof_lint_passed": true,
+  "rigor_score": 92,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "codex/gpt-6.2-astra:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "antigravity/gemini-4-neon:xhigh",
+    "final_signoff": "cursor/grok-4.7:xhigh",
+    "independent_families": [
+      "antigravity",
+      "codex",
+      "cursor"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-immuno-nlrp3-inflammasome\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (7 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_"
+}

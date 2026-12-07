@@ -1,0 +1,334 @@
+{
+  "sasa_method": "Bio.PDB.SASA.ShrakeRupley(probe_radius=1.40, n_points=160); Tien et al. 2013 MaxASA",
+  "covalent_9z03_bond": {
+    "residue": "A:CYS463.SG",
+    "ligand_atom": "A:A1CZP.C2",
+    "distance_A": 1.818
+  },
+  "reproducibility_9q8v_vs_9ihn_bal1516_pearson_r": 0.9848,
+  "decamer_9q8v_ablation": {
+    "chain_a_isolated_sasa_A2": 36396.6,
+    "chain_a_decamer_sasa_A2": 35385.0,
+    "inter_protomer_buried_sasa_A2": 1011.6,
+    "all10chains_inter_protomer_buried_sasa_A2": {
+      "A": 1011.6,
+      "B": 1032.5,
+      "C": 1028.8,
+      "D": 1039.8,
+      "E": 1040.6,
+      "F": 1076.2,
+      "G": 1061.2,
+      "H": 1072.3,
+      "I": 1028.5,
+      "J": 1056.2
+    },
+    "all10chains_buried_sasa_range_A2": [
+      1011.6,
+      1076.2
+    ],
+    "all10chains_buried_sasa_mean_sd_A2": [
+      1044.8,
+      21.0
+    ],
+    "nacht_buried_sasa_A2": 189.8,
+    "lrr_buried_sasa_A2": 821.9,
+    "n_interface_residues_ge10A2": 21,
+    "bal1516_n_atoms_occluded_by_neighbor": 0,
+    "bal1516_max_delta_sasa_A2": 0.0,
+    "bal1516_min_dist_to_neighbor_protomer_A": 19.38,
+    "bal1516_10chain_exposed_sasa_mean_A2": 47.92,
+    "bal1516_10chain_exposed_sasa_sd_A2": 2.62,
+    "bal1516_10chain_exposed_sasa_cv_pct": 5.467,
+    "bal1516_10chain_values_A2": [
+      44.83,
+      49.44,
+      49.52,
+      47.25,
+      49.36,
+      46.41,
+      52.46,
+      49.39,
+      43.55,
+      47.02
+    ]
+  },
+  "active_disk_8ej4_ablation": {
+    "chain_a_isolated_sasa_A2": 38692.4,
+    "chain_a_10mer_nlrp3_only_sasa_A2": 36377.9,
+    "chain_a_20mer_disk_sasa_A2": 35360.1,
+    "inter_subunit_buried_sasa_A2": 3332.3,
+    "nlrp3_nlrp3_buried_sasa_A2": 2314.5,
+    "nlrp3_nek7_buried_sasa_A2": 1017.8,
+    "nlrp3_nek7_standalone_buried_sasa_A2": 1017.8,
+    "fold_change_total_vs_9q8v_chainA": 3.29,
+    "fold_change_nlrp3_only_vs_9q8v_chainA": 2.29,
+    "projected_inactive_ligand_clashes_in_8ej4": {
+      "9Q8V:A1I4G": {
+        "min_heavy_atom_dist_to_8ej4_A": 0.94,
+        "n_atoms_clashing_lt_2_0A": 5,
+        "n_atoms_total": 31,
+        "clash_pct": 16.13
+      },
+      "9IHN:A1I4G": {
+        "min_heavy_atom_dist_to_8ej4_A": 0.98,
+        "n_atoms_clashing_lt_2_0A": 4,
+        "n_atoms_total": 31,
+        "clash_pct": 12.9
+      },
+      "9Z03:A1CZP": {
+        "min_heavy_atom_dist_to_8ej4_A": 0.43,
+        "n_atoms_clashing_lt_2_0A": 17,
+        "n_atoms_total": 29,
+        "clash_pct": 58.62
+      },
+      "7ALV:RM5": {
+        "min_heavy_atom_dist_to_8ej4_A": 0.84,
+        "n_atoms_clashing_lt_2_0A": 20,
+        "n_atoms_total": 29,
+        "clash_pct": 68.97
+      },
+      "8RI2:A1H02": {
+        "min_heavy_atom_dist_to_8ej4_A": 0.65,
+        "n_atoms_clashing_lt_2_0A": 24,
+        "n_atoms_total": 29,
+        "clash_pct": 82.76
+      }
+    }
+  },
+  "three_pocket_pairwise_geometry": {
+    "9Q8V_vs_9Z03": {
+      "centroid_dist_A": 35.9,
+      "min_heavy_dist_A": 27.33,
+      "shared_contacts_le4_5A": 0,
+      "jaccard_contacts": 0.0
+    },
+    "9Q8V_vs_7ALV": {
+      "centroid_dist_A": 27.01,
+      "min_heavy_dist_A": 21.39,
+      "shared_contacts_le4_5A": 0,
+      "jaccard_contacts": 0.0
+    },
+    "9Q8V_vs_8RI2": {
+      "centroid_dist_A": 28.55,
+      "min_heavy_dist_A": 22.61,
+      "shared_contacts_le4_5A": 0,
+      "jaccard_contacts": 0.0
+    },
+    "9Z03_vs_7ALV": {
+      "centroid_dist_A": 24.36,
+      "min_heavy_dist_A": 14.53,
+      "shared_contacts_le4_5A": 0,
+      "jaccard_contacts": 0.0
+    },
+    "9Z03_vs_8RI2": {
+      "centroid_dist_A": 23.93,
+      "min_heavy_dist_A": 13.69,
+      "shared_contacts_le4_5A": 0,
+      "jaccard_contacts": 0.0
+    },
+    "7ALV_vs_8RI2": {
+      "centroid_dist_A": 1.83,
+      "min_heavy_dist_A": 0.59,
+      "shared_contacts_le4_5A": 18,
+      "jaccard_contacts": 0.75
+    }
+  },
+  "top_bal1516_exit_atoms": [
+    {
+      "ccd_atom_id": "C10",
+      "element": "C",
+      "bound_sasa_A2_isolated_protomer": 12.076,
+      "bound_sasa_A2_intact_decamer": 12.076,
+      "exposed_pct_intact_decamer": 24.62,
+      "min_dist_to_neighbor_protomer_A": 22.68
+    },
+    {
+      "ccd_atom_id": "C24",
+      "element": "C",
+      "bound_sasa_A2_isolated_protomer": 6.038,
+      "bound_sasa_A2_intact_decamer": 6.038,
+      "exposed_pct_intact_decamer": 8.7,
+      "min_dist_to_neighbor_protomer_A": 19.38
+    },
+    {
+      "ccd_atom_id": "C28",
+      "element": "C",
+      "bound_sasa_A2_isolated_protomer": 5.283,
+      "bound_sasa_A2_intact_decamer": 5.283,
+      "exposed_pct_intact_decamer": 20.0,
+      "min_dist_to_neighbor_protomer_A": 21.74
+    },
+    {
+      "ccd_atom_id": "C12",
+      "element": "C",
+      "bound_sasa_A2_isolated_protomer": 5.283,
+      "bound_sasa_A2_intact_decamer": 5.283,
+      "exposed_pct_intact_decamer": 13.73,
+      "min_dist_to_neighbor_protomer_A": 21.04
+    },
+    {
+      "ccd_atom_id": "C27",
+      "element": "C",
+      "bound_sasa_A2_isolated_protomer": 3.774,
+      "bound_sasa_A2_intact_decamer": 3.774,
+      "exposed_pct_intact_decamer": 14.71,
+      "min_dist_to_neighbor_protomer_A": 21.21
+    },
+    {
+      "ccd_atom_id": "C08",
+      "element": "C",
+      "bound_sasa_A2_isolated_protomer": 2.264,
+      "bound_sasa_A2_intact_decamer": 2.264,
+      "exposed_pct_intact_decamer": 75.0,
+      "min_dist_to_neighbor_protomer_A": 23.7
+    },
+    {
+      "ccd_atom_id": "C09",
+      "element": "C",
+      "bound_sasa_A2_isolated_protomer": 2.264,
+      "bound_sasa_A2_intact_decamer": 2.264,
+      "exposed_pct_intact_decamer": 50.0,
+      "min_dist_to_neighbor_protomer_A": 23.23
+    },
+    {
+      "ccd_atom_id": "C30",
+      "element": "C",
+      "bound_sasa_A2_isolated_protomer": 2.264,
+      "bound_sasa_A2_intact_decamer": 2.264,
+      "exposed_pct_intact_decamer": 10.0,
+      "min_dist_to_neighbor_protomer_A": 23.7
+    }
+  ],
+  "top_np3562_exit_atoms": [
+    {
+      "ccd_atom_id": "C24",
+      "element": "C",
+      "bound_sasa_A2": 16.605,
+      "exposed_pct": 88.0,
+      "nearest_prot_res": "GLU629",
+      "nearest_prot_dist_A": 3.534
+    },
+    {
+      "ccd_atom_id": "C26",
+      "element": "C",
+      "bound_sasa_A2": 13.586,
+      "exposed_pct": 40.91,
+      "nearest_prot_res": "GLU629",
+      "nearest_prot_dist_A": 3.434
+    },
+    {
+      "ccd_atom_id": "C29",
+      "element": "C",
+      "bound_sasa_A2": 12.831,
+      "exposed_pct": 20.48,
+      "nearest_prot_res": "GLU629",
+      "nearest_prot_dist_A": 3.399
+    },
+    {
+      "ccd_atom_id": "O13",
+      "element": "O",
+      "bound_sasa_A2": 10.715,
+      "exposed_pct": 30.77,
+      "nearest_prot_res": "ALA227",
+      "nearest_prot_dist_A": 3.239
+    },
+    {
+      "ccd_atom_id": "C28",
+      "element": "C",
+      "bound_sasa_A2": 9.812,
+      "exposed_pct": 30.23,
+      "nearest_prot_res": "LEU628",
+      "nearest_prot_dist_A": 3.794
+    },
+    {
+      "ccd_atom_id": "N18",
+      "element": "N",
+      "bound_sasa_A2": 5.468,
+      "exposed_pct": 42.11,
+      "nearest_prot_res": "TYR632",
+      "nearest_prot_dist_A": 3.562
+    },
+    {
+      "ccd_atom_id": "C27",
+      "element": "C",
+      "bound_sasa_A2": 3.774,
+      "exposed_pct": 10.0,
+      "nearest_prot_res": "GLU629",
+      "nearest_prot_dist_A": 3.642
+    },
+    {
+      "ccd_atom_id": "C16",
+      "element": "C",
+      "bound_sasa_A2": 3.019,
+      "exposed_pct": 11.43,
+      "nearest_prot_res": "TYR632",
+      "nearest_prot_dist_A": 3.308
+    }
+  ],
+  "top_vvd908_exit_atoms": [
+    {
+      "ccd_atom_id": "C1",
+      "element": "C",
+      "bound_sasa_A2": 59.627,
+      "exposed_pct": 89.77,
+      "nearest_prot_res": "CYS463",
+      "nearest_prot_dist_A": 3.023
+    },
+    {
+      "ccd_atom_id": "C3",
+      "element": "C",
+      "bound_sasa_A2": 14.341,
+      "exposed_pct": 63.33,
+      "nearest_prot_res": "CYS463",
+      "nearest_prot_dist_A": 2.851
+    },
+    {
+      "ccd_atom_id": "O1",
+      "element": "O",
+      "bound_sasa_A2": 12.724,
+      "exposed_pct": 50.0,
+      "nearest_prot_res": "CYS463",
+      "nearest_prot_dist_A": 3.606
+    },
+    {
+      "ccd_atom_id": "C15",
+      "element": "C",
+      "bound_sasa_A2": 7.548,
+      "exposed_pct": 34.48,
+      "nearest_prot_res": "SER448",
+      "nearest_prot_dist_A": 4.207
+    },
+    {
+      "ccd_atom_id": "C5",
+      "element": "C",
+      "bound_sasa_A2": 7.548,
+      "exposed_pct": 27.78,
+      "nearest_prot_res": "LYS595",
+      "nearest_prot_dist_A": 4.086
+    },
+    {
+      "ccd_atom_id": "C4",
+      "element": "C",
+      "bound_sasa_A2": 4.529,
+      "exposed_pct": 85.71,
+      "nearest_prot_res": "CYS463",
+      "nearest_prot_dist_A": 3.515
+    },
+    {
+      "ccd_atom_id": "C7",
+      "element": "C",
+      "bound_sasa_A2": 3.019,
+      "exposed_pct": 40.0,
+      "nearest_prot_res": "LEU592",
+      "nearest_prot_dist_A": 3.775
+    },
+    {
+      "ccd_atom_id": "C2",
+      "element": "C",
+      "bound_sasa_A2": 1.51,
+      "exposed_pct": 5.13,
+      "nearest_prot_res": "CYS463",
+      "nearest_prot_dist_A": 1.818
+    }
+  ]
+}

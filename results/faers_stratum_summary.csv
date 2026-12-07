@@ -1,0 +1,19 @@
+comparison_id,stratum,attribution_tier,drug_a,n_a_disjoint,drug_b,n_b_disjoint,n_coexposed_excluded,shared_safetyreportids
+STILLS_AID__CANA_vs_ANAK,Autoinflammatory: Still's / sJIA & Periodic Fever,report_level_indication,CANAKINUMAB,1594,ANAKINRA,1312,722,0
+STILLS_AID__CANA_vs_ANAK,Autoinflammatory: Still's / sJIA & Periodic Fever,drug_entry_indication,CANAKINUMAB,1550,ANAKINRA,1187,563,0
+STILLS_AID__CANA_vs_ANAK,Autoinflammatory: Still's / sJIA & Periodic Fever,drug_entry_suspect_char1,CANAKINUMAB,1499,ANAKINRA,1108,481,0
+PERICARDITIS__RILO_vs_COLCH,Pericarditis (Rilonacept vs Colchicine),report_level_indication,RILONACEPT,588,COLCHICINE,1011,224,0
+PERICARDITIS__RILO_vs_COLCH,Pericarditis (Rilonacept vs Colchicine),drug_entry_indication,RILONACEPT,588,COLCHICINE,927,141,0
+PERICARDITIS__RILO_vs_COLCH,Pericarditis (Rilonacept vs Colchicine),drug_entry_suspect_char1,RILONACEPT,577,COLCHICINE,681,111,0
+PERICARDITIS__RILO_vs_ANAK,Pericarditis (Rilonacept vs Anakinra),report_level_indication,RILONACEPT,688,ANAKINRA,226,24,0
+PERICARDITIS__RILO_vs_ANAK,Pericarditis (Rilonacept vs Anakinra),drug_entry_indication,RILONACEPT,680,ANAKINRA,213,18,0
+PERICARDITIS__RILO_vs_ANAK,Pericarditis (Rilonacept vs Anakinra),drug_entry_suspect_char1,RILONACEPT,664,ANAKINRA,174,7,0
+PERICARDITIS__ANAK_vs_COLCH,Pericarditis (Anakinra vs Colchicine),report_level_indication,ANAKINRA,148,COLCHICINE,1033,180,0
+PERICARDITIS__ANAK_vs_COLCH,Pericarditis (Anakinra vs Colchicine),drug_entry_indication,ANAKINRA,144,COLCHICINE,892,153,0
+PERICARDITIS__ANAK_vs_COLCH,Pericarditis (Anakinra vs Colchicine),drug_entry_suspect_char1,ANAKINRA,143,COLCHICINE,642,91,0
+GOUT__ANAK_vs_COLCH,Gout (Anakinra vs Colchicine),report_level_indication,ANAKINRA,78,COLCHICINE,1429,20,0
+GOUT__ANAK_vs_COLCH,Gout (Anakinra vs Colchicine),drug_entry_indication,ANAKINRA,69,COLCHICINE,1232,12,0
+GOUT__ANAK_vs_COLCH,Gout (Anakinra vs Colchicine),drug_entry_suspect_char1,ANAKINRA,69,COLCHICINE,666,8,0
+GOUT__IL1BIOLOGICS_vs_COLCH,Gout (Pooled IL-1 Biologics [Anakinra+Canakinumab] vs Colchicine),report_level_indication,IL1_BIOLOGICS,93,COLCHICINE,1427,24,0
+GOUT__IL1BIOLOGICS_vs_COLCH,Gout (Pooled IL-1 Biologics [Anakinra+Canakinumab] vs Colchicine),drug_entry_indication,IL1_BIOLOGICS,83,COLCHICINE,1231,13,0
+GOUT__IL1BIOLOGICS_vs_COLCH,Gout (Pooled IL-1 Biologics [Anakinra+Canakinumab] vs Colchicine),drug_entry_suspect_char1,IL1_BIOLOGICS,83,COLCHICINE,666,8,0

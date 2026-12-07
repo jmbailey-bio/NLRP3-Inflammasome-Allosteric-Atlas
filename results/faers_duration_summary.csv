@@ -1,0 +1,41 @@
+comparison_id,drug,subset,duration_metric,n_with_dates,n_total,median_days,iqr_low,iqr_high
+STILLS_AID__CANA_vs_ANAK,CANAKINUMAB,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),900,1550,122.0,23.0,601.0
+STILLS_AID__CANA_vs_ANAK,CANAKINUMAB,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),116,186,174.0,27.8,596.0
+STILLS_AID__CANA_vs_ANAK,CANAKINUMAB,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),29,54,14.0,0.0,185.0
+STILLS_AID__CANA_vs_ANAK,CANAKINUMAB,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),29,43,84.0,17.0,515.0
+STILLS_AID__CANA_vs_ANAK,ANAKINRA,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),556,1187,118.5,25.0,663.5
+STILLS_AID__CANA_vs_ANAK,ANAKINRA,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),39,140,292.0,29.0,1089.5
+STILLS_AID__CANA_vs_ANAK,ANAKINRA,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),14,45,164.5,77.2,341.0
+STILLS_AID__CANA_vs_ANAK,ANAKINRA,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),7,20,49.0,34.5,149.5
+PERICARDITIS__RILO_vs_COLCH,RILONACEPT,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),239,588,188.0,68.5,312.5
+PERICARDITIS__RILO_vs_COLCH,RILONACEPT,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),6,10,56.5,8.0,117.0
+PERICARDITIS__RILO_vs_COLCH,RILONACEPT,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),1,6,1345.0,1345.0,1345.0
+PERICARDITIS__RILO_vs_COLCH,RILONACEPT,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),15,25,226.0,28.0,357.0
+PERICARDITIS__RILO_vs_COLCH,COLCHICINE,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),137,927,31.0,16.0,109.0
+PERICARDITIS__RILO_vs_COLCH,COLCHICINE,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),3,27,23.0,19.0,247.0
+PERICARDITIS__RILO_vs_COLCH,COLCHICINE,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),9,81,23.0,23.0,45.0
+PERICARDITIS__RILO_vs_COLCH,COLCHICINE,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),9,50,63.0,23.0,110.0
+PERICARDITIS__RILO_vs_ANAK,RILONACEPT,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),279,680,174.0,38.0,301.5
+PERICARDITIS__RILO_vs_ANAK,RILONACEPT,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),7,13,81.0,16.0,119.0
+PERICARDITIS__RILO_vs_ANAK,RILONACEPT,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),1,7,1345.0,1345.0,1345.0
+PERICARDITIS__RILO_vs_ANAK,RILONACEPT,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),16,27,234.5,29.0,373.5
+PERICARDITIS__RILO_vs_ANAK,ANAKINRA,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),97,213,295.0,33.0,694.0
+PERICARDITIS__RILO_vs_ANAK,ANAKINRA,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),10,12,895.5,454.8,1363.2
+PERICARDITIS__RILO_vs_ANAK,ANAKINRA,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),0,0,,,
+PERICARDITIS__RILO_vs_ANAK,ANAKINRA,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),1,2,233.0,233.0,233.0
+PERICARDITIS__ANAK_vs_COLCH,ANAKINRA,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),89,144,313.0,31.0,731.0
+PERICARDITIS__ANAK_vs_COLCH,ANAKINRA,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),10,12,895.5,454.8,1363.2
+PERICARDITIS__ANAK_vs_COLCH,ANAKINRA,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),0,0,,,
+PERICARDITIS__ANAK_vs_COLCH,ANAKINRA,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),0,1,,,
+PERICARDITIS__ANAK_vs_COLCH,COLCHICINE,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),137,892,31.0,16.0,109.0
+PERICARDITIS__ANAK_vs_COLCH,COLCHICINE,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),3,27,23.0,19.0,247.0
+PERICARDITIS__ANAK_vs_COLCH,COLCHICINE,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),9,81,23.0,23.0,45.0
+PERICARDITIS__ANAK_vs_COLCH,COLCHICINE,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),8,49,48.5,22.0,96.5
+GOUT__ANAK_vs_COLCH,ANAKINRA,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),49,69,174.0,29.0,386.0
+GOUT__ANAK_vs_COLCH,ANAKINRA,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),4,6,203.5,99.8,435.8
+GOUT__ANAK_vs_COLCH,ANAKINRA,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),2,5,198.0,121.0,275.0
+GOUT__ANAK_vs_COLCH,ANAKINRA,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),0,0,,,
+GOUT__ANAK_vs_COLCH,COLCHICINE,All stratum reports,median start-to-stop/receipt duration (days; NOT time-to-onset),521,1232,11.0,4.0,66.0
+GOUT__ANAK_vs_COLCH,COLCHICINE,Serious infection (serious=1 + cluster),median start-to-stop/receipt duration (days; NOT time-to-onset),26,62,72.0,11.8,462.2
+GOUT__ANAK_vs_COLCH,COLCHICINE,All-cause fatal outcome,median start-to-stop/receipt duration (days; NOT time-to-onset),41,123,17.0,3.0,117.0
+GOUT__ANAK_vs_COLCH,COLCHICINE,Rhabdomyolysis / Myopathy / CPK cluster,median start-to-stop/receipt duration (days; NOT time-to-onset),25,104,10.0,5.0,21.0

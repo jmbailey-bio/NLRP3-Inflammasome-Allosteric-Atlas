@@ -1,0 +1,25 @@
+{
+  "n_reference_compounds": 6,
+  "n_designed_analogs": 12,
+  "all_12_verified_exact_ccd_attachment": true,
+  "all_12_zero_pains": true,
+  "all_12_zero_brenk": true,
+  "all_12_zero_unassigned_stereo": true,
+  "all_12_veber_pass": true,
+  "negative_self_tests": {
+    "inverted_stereocenter_bal1516_rejected": true,
+    "inverted_stereocenter_bal1516_reason": "chiral_substruct_mismatch",
+    "inverted_stereocenter_np3562_rejected": true,
+    "inverted_stereocenter_np3562_reason": "chiral_substruct_mismatch",
+    "symmetric_atom_rm5_c8_rejected": true,
+    "symmetric_atom_rm5_c8_reason": "modified_sets={('C13',), ('C8',)}, unassigned=[(2, '?')]"
+  },
+  "series_a_tpsa_range_A2": [
+    84.0,
+    127.09
+  ],
+  "series_b_tpsa_range_A2": [
+    91.87,
+    134.96
+  ]
+}
