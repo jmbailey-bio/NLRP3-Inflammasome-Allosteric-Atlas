@@ -3,7 +3,7 @@
 Passed internal AI review (2026-12-07).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24925603.svg)](https://doi.org/10.5281/zenodo.24925603)
-[![Verified Reproducible](https://github.com/jmbailey-bio/NLRP3-Inflammasome-Allosteric-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/NLRP3-Inflammasome-Allosteric-Atlas/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/NLRP3-Inflammasome-Allosteric-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/NLRP3-Inflammasome-Allosteric-Atlas/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Preprint:** *Covalent and Non-Sulfonylurea Allosteric NLRP3 Inhibition vs. Downstream IL-1/Colchicine Therapy: 2026 Cryo-EM Forensics (9Q8V/9IHN/9Z03/8EJ4/7ALV/8RI2), Autoinflammatory Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and CNS-vs-Peripheral Exit-Vector Design*
@@ -14,7 +14,7 @@ Passed internal AI review (2026-12-07).
 
 ---
 
-## Key Live-Verified Translational Findings
+## Key Translational Findings
 
 1. **Human Genetics, Purifying Constraint & 4-Cohort Autoinflammatory Transcriptomics (`scripts/01_genomics_and_geo_cohorts.py`):**
    - **gnomAD constraint:** `NLRP3` combines relative loss-of-function tolerance (`LOEUF = 0.6688`, `pLI = 8.40e-7`, `48` observed vs `91.29` expected pLoF variants) with strong missense purifying constraint (`mis_z = +3.52`), contrasting with essential mitotic `NEK7` (`LOEUF = 0.5988`, `pLI = 0.378`, `mis_z = +2.46`) and unconstrained `GSDMD` (`LOEUF = 1.2602`, `mis_z = -0.17`).
